@@ -48,5 +48,5 @@ A RenderFlex overflowed by 520 pixels on the right.
 
 ## การใช้ AI
 
-ใช้ ChatGPT (Codex) ช่วยอ่านโจทย์และสไลด์ เขียนโค้ด Dart และ Flutter รันชุดทดสอบและทดลองถอด `Expanded` จับภาพแอปสองแนว และร่างคำตอบจากผลทดสอบจริง
+ใช้ ChatGPT (Codex) ช่วยพัฒนาโค้ด Dart และ Flutter ทดสอบแอป และร่างคำตอบ
 
